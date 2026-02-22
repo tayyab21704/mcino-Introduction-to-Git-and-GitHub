@@ -1,0 +1,8 @@
+(base) PS D:\test> cd mcino-Introduction-to-Git-and-GitHub
+(base) PS D:\test\mcino-Introduction-to-Git-and-GitHub> git branch -a
+  bug-fix-typo
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/bug-fix-typo
+  remotes/origin/main
+(base) PS D:\test\mcino-Introduction-to-Git-and-GitHub> 
